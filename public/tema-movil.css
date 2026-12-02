@@ -319,3 +319,32 @@ body[data-nf-mobile-theme="dark"] .nav-menu {
 body[data-nf-mobile-theme="dark"] .nav-menu .nav-link {
   color: #eaf5ed !important;
 }
+
+
+/* Más zonas de marca para que el tema abarque toda la experiencia. */
+body[data-nf-mobile-palette="true"] .nav-menu {
+  background-color: var(--nf-accent-soft) !important;
+}
+body[data-nf-mobile-palette="true"] .serv-hero-media::before,
+body[data-nf-mobile-palette="true"] .serv-specialty-featured {
+  background: var(--nf-accent-soft) !important;
+  border-color: var(--nf-accent-border) !important;
+}
+body[data-nf-mobile-palette="true"] .serv-floating-icon,
+body[data-nf-mobile-palette="true"] .serv-step > div {
+  background: var(--nf-accent-soft) !important;
+  color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .serv-plan-card.popular {
+  border-color: var(--nf-accent) !important;
+  background: linear-gradient(180deg, var(--nf-accent-soft) 0%, #fff 48%) !important;
+}
+body[data-nf-mobile-palette="true"].rc {
+  background: linear-gradient(180deg, var(--nf-accent-soft) 0, #f8fcf9 320px, #fff 720px) !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-plan-card.popular {
+  background: linear-gradient(180deg, #253a2c 0%, #202d25 60%) !important;
+}
+body[data-nf-mobile-theme="dark"].rc {
+  background: linear-gradient(180deg, #17221b 0, #101814 720px) !important;
+}
