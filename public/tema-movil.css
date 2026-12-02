@@ -448,3 +448,62 @@ body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .nav-menu .nav
   color: var(--nf-accent-dark) !important;
   -webkit-text-fill-color: var(--nf-accent-dark) !important;
 }
+
+
+/* FIX DEFINITIVO DE CONTRASTE DEL MENÚ MÓVIL.
+   El menú no debe heredar el tono pastel del acento en los textos.
+   Se define explícitamente el fondo y el texto según el modo activo. */
+@media (max-width: 768px) {
+  body[data-nf-mobile-theme="light"] #nav-menu,
+  body[data-nf-mobile-theme="light"] #nav-menu.active {
+    background: #ffffff !important;
+    border-color: #dce5df !important;
+  }
+  body[data-nf-mobile-theme="light"] #nav-menu .nav-link,
+  body[data-nf-mobile-theme="light"] #nav-menu .menu-item,
+  body[data-nf-mobile-theme="light"] #nav-menu a {
+    color: #17231b !important;
+    -webkit-text-fill-color: #17231b !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+  }
+  body[data-nf-mobile-theme="light"] #nav-menu #btnAbrirLogin,
+  body[data-nf-mobile-theme="light"] #nav-menu #btnAbrirLogin span {
+    color: #17231b !important;
+    -webkit-text-fill-color: #17231b !important;
+  }
+
+  body[data-nf-mobile-theme="dark"] {
+    background: #101814 !important;
+    color: #f2f5f3 !important;
+  }
+  body[data-nf-mobile-theme="dark"] #nav-menu,
+  body[data-nf-mobile-theme="dark"] #nav-menu.active {
+    background: #17221b !important;
+    border-color: #34483a !important;
+  }
+  body[data-nf-mobile-theme="dark"] #nav-menu .nav-link,
+  body[data-nf-mobile-theme="dark"] #nav-menu .menu-item,
+  body[data-nf-mobile-theme="dark"] #nav-menu a,
+  body[data-nf-mobile-theme="dark"] #nav-menu #btnAbrirLogin,
+  body[data-nf-mobile-theme="dark"] #nav-menu #btnAbrirLogin span {
+    color: #f2f5f3 !important;
+    -webkit-text-fill-color: #f2f5f3 !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+  }
+  body[data-nf-mobile-theme="dark"] .header-navbar,
+  body[data-nf-mobile-theme="dark"] .navbar {
+    background: #101814 !important;
+    color: #f2f5f3 !important;
+  }
+  body[data-nf-mobile-theme="dark"] .logo,
+  body[data-nf-mobile-theme="dark"] .logo > i {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+  body[data-nf-mobile-theme="dark"] .logo span {
+    color: #8ee3a5 !important;
+    -webkit-text-fill-color: #8ee3a5 !important;
+  }
+}
