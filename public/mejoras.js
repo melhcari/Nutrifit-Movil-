@@ -16,6 +16,7 @@
         return suma % 10 === 0;
     }
     function marca(n) {
+        if (n === "0000000000000000") return "DEMO";
         if (/^4/.test(n)) return "Visa";
         if (/^(5[1-5]|2[2-7])/.test(n)) return "Mastercard";
         if (/^3[47]/.test(n)) return "American Express";
@@ -32,9 +33,9 @@
               '<div id="pago-form">' +
                 '<h3 id="pago-tit">Pagar plan</h3>' +
                 '<p class="res"><span id="pago-plan"></span><strong id="pago-precio"></strong></p>' +
-                '<p class="sim">Simulación de práctica: no se cobra nada ni se guarda ningún dato. No escribas una tarjeta real.</p>' +
+                '<p class="sim">Simulación de práctica: no se realiza ningún cobro ni se guarda ningún dato. Para la demostración visual puedes usar 0000 0000 0000 0000; no es una tarjeta real.</p>' +
                 '<label>Nombre en la tarjeta<input id="pago-nombre" name="nf-nombre" type="text" autocomplete="off" placeholder="Como aparece en la tarjeta"></label>' +
-                '<label>Número de tarjeta<span class="marca" id="pago-marca"></span><input id="pago-num" name="nf-num" type="text" inputmode="numeric" autocomplete="off" placeholder="4242 4242 4242 4242" maxlength="23"></label>' +
+                '<label>Número de tarjeta<span class="marca" id="pago-marca"></span><input id="pago-num" name="nf-num" type="text" inputmode="numeric" autocomplete="off" placeholder="0000 0000 0000 0000" maxlength="23"></label>' +
                 '<div class="fila">' +
                   '<label>Vence<input id="pago-exp" name="nf-exp" type="text" inputmode="numeric" autocomplete="off" placeholder="MM/AA" maxlength="5"></label>' +
                   '<label>CVV<input id="pago-cvv" name="nf-cvv" type="text" inputmode="numeric" autocomplete="off" placeholder="123" maxlength="4"></label>' +
@@ -78,7 +79,7 @@
         var cvv = digitos($("#pago-cvv").value);
         var err = "";
         if (nombre.length < 3) err = "Escribe el nombre como aparece en la tarjeta.";
-        else if (num.length < 13 || !luhn(num)) err = "El número de tarjeta no es válido. Para probar usa 4242 4242 4242 4242.";
+        else if (num.length < 13 || !(num === "0000000000000000" || luhn(num))) err = "Para esta simulación usa 0000 0000 0000 0000 o un número de prueba válido.";
         else if (!m || +m[1] < 1 || +m[1] > 12 || new Date(2000 + +m[2], +m[1], 1) <= new Date()) err = "Revisa la fecha de vencimiento (MM/AA): no debe estar vencida.";
         else if (!/^\d{3,4}$/.test(cvv)) err = "El CVV debe tener 3 o 4 números.";
         $("#pago-err").textContent = err;
