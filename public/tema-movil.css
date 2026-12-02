@@ -246,3 +246,76 @@ body[data-nf-mobile-theme="dark"] .rc-footer {
   background: #0f1712 !important;
 }
 body[data-nf-mobile-theme="dark"] .serv-final-cta { color: #fff !important; }
+
+
+/* Acentos de marca en toda la página principal, incluidos estilos inline antiguos. */
+body[data-nf-mobile-palette="true"] .hero h1 span,
+body[data-nf-mobile-palette="true"] .logo span,
+body[data-nf-mobile-palette="true"] .faq-icon,
+body[data-nf-mobile-palette="true"] .price,
+body[data-nf-mobile-palette="true"] .nav-link[aria-current="page"] {
+  color: var(--nf-accent-dark) !important;
+  -webkit-text-fill-color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .btn-main,
+body[data-nf-mobile-palette="true"] #menuLoginSection button,
+body[data-nf-mobile-palette="true"] .mobile-login-btn button,
+body[data-nf-mobile-palette="true"] #authContainer #btnIniciarSesion {
+  background: var(--nf-accent) !important;
+  border-color: var(--nf-accent) !important;
+  color: var(--nf-mobile-accent-contrast, #fff) !important;
+  box-shadow: 0 6px 16px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] [style*="background: #28a745"],
+body[data-nf-mobile-palette="true"] [style*="background:#28a745"],
+body[data-nf-mobile-palette="true"] [style*="background-color: #28a745"],
+body[data-nf-mobile-palette="true"] [style*="background-color:#28a745"] {
+  background: var(--nf-accent) !important;
+  border-color: var(--nf-accent-border) !important;
+  color: var(--nf-mobile-accent-contrast, #fff) !important;
+  box-shadow: 0 6px 16px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] [style*="background: #28a745"] *,
+body[data-nf-mobile-palette="true"] [style*="background:#28a745"] *,
+body[data-nf-mobile-palette="true"] [style*="background-color: #28a745"] *,
+body[data-nf-mobile-palette="true"] [style*="background-color:#28a745"] * {
+  color: var(--nf-mobile-accent-contrast, #fff) !important;
+}
+body[data-nf-mobile-palette="true"] .carousel-item.square-card-green,
+body[data-nf-mobile-palette="true"] main > section[style*="background: #28a745"] *,
+body[data-nf-mobile-palette="true"] main > section[style*="background:#28a745"] * {
+  color: var(--nf-mobile-accent-contrast, #fff) !important;
+}
+
+/* En modo oscuro, los acentos suaves se mezclan con superficies oscuras. */
+body[data-nf-mobile-theme="dark"][data-nf-mobile-palette="true"] {
+  --nf-accent-soft: color-mix(in srgb, var(--nf-mobile-accent, #28a745) 24%, #17221b);
+  --nf-accent-soft-strong: color-mix(in srgb, var(--nf-mobile-accent, #28a745) 32%, #202d25);
+  --nf-accent-dark: color-mix(in srgb, var(--nf-mobile-accent, #28a745) 52%, #d9f4e0);
+  --sv-green-light: var(--nf-accent-soft);
+}
+body[data-nf-mobile-theme="dark"] .serv-hero h1,
+body[data-nf-mobile-theme="dark"] .serv-hero h1 span,
+body[data-nf-mobile-theme="dark"] .serv-specialty-more h4,
+body[data-nf-mobile-theme="dark"] .serv-habit-card h3,
+body[data-nf-mobile-theme="dark"] .serv-plan-card h3,
+body[data-nf-mobile-theme="dark"] .serv-plan-price strong {
+  color: #eaf5ed !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-btn-outline,
+body[data-nf-mobile-theme="dark"] .serv-btn-plan {
+  background: #202d25 !important;
+  border-color: #526b58 !important;
+  color: #eaf5ed !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-specialty-icon,
+body[data-nf-mobile-theme="dark"] .serv-tool-icon {
+  background: #253a2c !important;
+  color: #a6dfb5 !important;
+}
+body[data-nf-mobile-theme="dark"] .nav-menu {
+  background: #17221b !important;
+}
+body[data-nf-mobile-theme="dark"] .nav-menu .nav-link {
+  color: #eaf5ed !important;
+}
