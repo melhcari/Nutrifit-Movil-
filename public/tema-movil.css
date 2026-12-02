@@ -348,3 +348,73 @@ body[data-nf-mobile-theme="dark"] .serv-plan-card.popular {
 body[data-nf-mobile-theme="dark"].rc {
   background: linear-gradient(180deg, #17221b 0, #101814 720px) !important;
 }
+
+
+/* Página de detalle de recetas: propagar la paleta a sus paneles y controles. */
+body[data-nf-mobile-palette="true"] .etiqueta,
+body[data-nf-mobile-palette="true"] .ingredientes-panel {
+  border-color: var(--nf-accent-border) !important;
+  box-shadow: 0 6px 18px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] .consejo-cocina,
+body[data-nf-mobile-palette="true"] .paso-consejo,
+body[data-nf-mobile-palette="true"] .nota,
+body[data-nf-mobile-palette="true"] .ingredientes-checklist li.tiene {
+  border-left-color: var(--nf-accent) !important;
+  background: var(--nf-accent-soft) !important;
+}
+body[data-nf-mobile-palette="true"] .et-cab,
+body[data-nf-mobile-palette="true"] .fila,
+body[data-nf-mobile-palette="true"] .ing li,
+body[data-nf-mobile-palette="true"] .pasos li {
+  border-color: color-mix(in srgb, var(--nf-accent) 20%, #dce9df) !important;
+}
+body[data-nf-mobile-palette="true"] .et-cab h2,
+body[data-nf-mobile-palette="true"] .fila strong,
+body[data-nf-mobile-palette="true"] .pasos li::before,
+body[data-nf-mobile-palette="true"] .ingredientes-conteo {
+  color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .ing li::before {
+  border-color: var(--nf-accent) !important;
+  background: var(--nf-accent-soft) !important;
+}
+body[data-nf-mobile-palette="true"] #ojo,
+body[data-nf-mobile-palette="true"] #reiniciarIngredientes {
+  border-color: var(--nf-accent-border) !important;
+  color: var(--nf-accent-dark) !important;
+  background: var(--nf-accent-soft) !important;
+}
+body[data-nf-mobile-palette="true"] #ojo[aria-pressed="true"] {
+  color: var(--nf-mobile-accent-contrast, #fff) !important;
+  background: var(--nf-accent) !important;
+}
+
+/* Detalle de receta en modo oscuro. */
+body[data-nf-mobile-theme="dark"] .etiqueta,
+body[data-nf-mobile-theme="dark"] .ingredientes-panel {
+  background: #202d25 !important;
+  border-color: #34483a !important;
+  color: #edf4ef !important;
+}
+body[data-nf-mobile-theme="dark"] .consejo-cocina,
+body[data-nf-mobile-theme="dark"] .paso-consejo,
+body[data-nf-mobile-theme="dark"] .nota,
+body[data-nf-mobile-theme="dark"] .ingredientes-checklist li.tiene {
+  background: #253a2c !important;
+  color: #dbe9df !important;
+}
+body[data-nf-mobile-theme="dark"] .det h1,
+body[data-nf-mobile-theme="dark"] .det h2,
+body[data-nf-mobile-theme="dark"] .det h3,
+body[data-nf-mobile-theme="dark"] .paso-principal,
+body[data-nf-mobile-theme="dark"] .fila,
+body[data-nf-mobile-theme="dark"] .ingrediente-etiqueta {
+  color: #edf4ef !important;
+}
+body[data-nf-mobile-theme="dark"] .et-cab,
+body[data-nf-mobile-theme="dark"] .fila,
+body[data-nf-mobile-theme="dark"] .ing li,
+body[data-nf-mobile-theme="dark"] .pasos li {
+  border-color: #3b5142 !important;
+}
