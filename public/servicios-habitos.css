@@ -12,7 +12,7 @@
 
 .serv-habit-card .serv-tool-icon {
     background: #eaf6ed;
-    color: #23864a;
+    color: var(--sv-green, #23864a);
 }
 
 .serv-habit-card .serv-tool-top {
@@ -34,7 +34,7 @@
 .serv-habit-action {
     margin-top: 15px;
     padding: 11px 12px;
-    border-left: 3px solid #28a745;
+    border-left: 3px solid var(--sv-green, var(--sv-green, #23864a));
     border-radius: 0 10px 10px 0;
     background: #f1f8f2;
     color: #43564a;
@@ -43,7 +43,7 @@
 }
 
 .serv-habit-action strong {
-    color: #216b3b;
+    color: var(--sv-green-dark, #216b3b);
 }
 
 .serv-habit-details {
@@ -53,7 +53,7 @@
 }
 
 .serv-habit-details summary {
-    color: #23864a;
+    color: var(--sv-green, #23864a);
     font-size: .75rem;
     font-weight: 700;
     cursor: pointer;
@@ -73,7 +73,7 @@
     align-items: center;
     gap: 7px;
     margin-top: 13px;
-    color: #23864a;
+    color: var(--sv-green, #23864a);
     font-size: .75rem;
     font-weight: 700;
     text-decoration: none;
@@ -97,7 +97,7 @@
 
 .serv-habits-disclaimer i {
     margin-right: 6px;
-    color: #23864a;
+    color: var(--sv-green, #23864a);
 }
 
 .serv-habits-sources {
@@ -112,7 +112,7 @@
 }
 
 .serv-habits-sources a {
-    color: #23864a;
+    color: var(--sv-green, #23864a);
     font-weight: 600;
     text-decoration: underline;
     text-underline-offset: 2px;
@@ -127,3 +127,16 @@
         padding: 19px;
     }
 }
+
+
+/* Contenido organizado dentro de tarjetas plegables. */
+.serv-habit-card { display:flex; flex-direction:column; min-height:100%; }
+.serv-habit-card .serv-habit-action { border-left-color:var(--sv-green, #23864a); background:var(--sv-green-light, #eaf6ed); }
+.serv-habit-card .serv-habit-action strong,
+.serv-habit-card .serv-habit-details summary,
+.serv-habit-card .serv-habit-link { color:var(--sv-green-dark, #216b3b); }
+.serv-habit-card .serv-habit-details { margin-top:auto; padding-top:13px; }
+.serv-habit-details a, .serv-source-list a { color:var(--sv-green-dark, #216b3b); font-weight:700; }
+.serv-source-list { display:grid; gap:8px; margin:12px 0 0; padding-left:18px; color:var(--sv-muted, #68756c); font-size:.73rem; }
+.serv-habits-info-card { grid-column:1 / -1; max-width:100%; }
+@media (max-width:680px) { .serv-habits-info-card { grid-column:auto; } }
