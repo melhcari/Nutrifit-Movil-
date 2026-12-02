@@ -418,3 +418,33 @@ body[data-nf-mobile-theme="dark"] .ing li,
 body[data-nf-mobile-theme="dark"] .pasos li {
   border-color: #3b5142 !important;
 }
+
+
+/* Corrección móvil: los enlaces del menú deben contrastar con la superficie
+   clara de la paleta. Los acentos muy pastel también necesitan un tono de
+   marca suficientemente oscuro para el logotipo. */
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] {
+  --nf-accent-dark: color-mix(in srgb, var(--nf-mobile-accent, #28a745) 38%, #102016);
+}
+
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .nav-menu .nav-link,
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .nav-menu .menu-item {
+  color: #17231b !important;
+  -webkit-text-fill-color: #17231b !important;
+  opacity: 1 !important;
+}
+
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .logo > i,
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .logo span,
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .marca-icono,
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .marca-fit {
+  color: var(--nf-accent-dark) !important;
+  -webkit-text-fill-color: var(--nf-accent-dark) !important;
+  opacity: 1 !important;
+}
+
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .nav-menu .nav-link:hover,
+body[data-nf-mobile-theme="light"][data-nf-mobile-palette="true"] .nav-menu .nav-link:focus-visible {
+  color: var(--nf-accent-dark) !important;
+  -webkit-text-fill-color: var(--nf-accent-dark) !important;
+}
