@@ -185,3 +185,32 @@
 @media (prefers-reduced-motion: reduce) {
     .servicios-page *, .servicios-page *::before, .servicios-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* Información científica desplegable dentro de cada tarjeta. */
+.serv-specialty-card { display:flex; flex-direction:column; align-items:stretch; }
+.serv-specialty-card > p { min-height:0; flex:1; }
+.serv-specialty-details { margin-top:17px; border-top:1px solid var(--sv-border); padding-top:12px; }
+.serv-specialty-details summary {
+ display:flex; align-items:center; justify-content:space-between; gap:12px;
+ color:var(--sv-green); cursor:pointer; font-size:.76rem; font-weight:800; list-style:none;
+}
+.serv-specialty-details summary::-webkit-details-marker { display:none; }
+.serv-specialty-details summary i { transition:transform .2s ease; }
+.serv-specialty-details[open] summary i { transform:rotate(180deg); }
+.serv-specialty-more { padding-top:12px; }
+.serv-specialty-more h4 { margin:5px 0 8px; color:var(--sv-text); font-size:.82rem; }
+.serv-specialty-more ul {
+ display:grid; gap:8px; margin:0; padding-left:18px;
+ color:var(--sv-muted); font-size:.76rem; line-height:1.65;
+}
+.serv-specialty-more li::marker { color:var(--sv-green); }
+.serv-specialty-more .serv-evidence-note {
+ min-height:0; margin:11px 0; padding:10px 12px;
+ border-left:3px solid var(--sv-green); border-radius:0 9px 9px 0;
+ background:var(--sv-green-light); color:var(--sv-muted); font-size:.72rem; line-height:1.6;
+}
+.serv-specialty-more > a {
+ display:inline-flex; align-items:center; gap:7px; color:var(--sv-green-dark);
+ font-size:.72rem; font-weight:700; text-decoration:underline; text-underline-offset:3px;
+}
