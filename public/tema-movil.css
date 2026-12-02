@@ -1,0 +1,248 @@
+/* NutriFit Móvil — apariencia global compartida.
+   Mantiene la identidad verde/blanco/negro y permite aplicar el color elegido
+   a todas las páginas, sin teñir avisos, estados o mensajes semánticos. */
+body[data-nf-mobile-palette="true"] {
+  --nf-accent: var(--nf-mobile-accent, #28a745);
+  --nf-accent-soft: color-mix(in srgb, var(--nf-accent) 12%, #ffffff);
+  --nf-accent-soft-strong: color-mix(in srgb, var(--nf-accent) 21%, #ffffff);
+  --nf-accent-dark: color-mix(in srgb, var(--nf-accent) 68%, #000000);
+  --nf-accent-darker: color-mix(in srgb, var(--nf-accent) 48%, #000000);
+  --nf-accent-border: color-mix(in srgb, var(--nf-accent) 42%, #ffffff);
+  --nf-accent-shadow: color-mix(in srgb, var(--nf-accent) 24%, transparent);
+}
+
+/* Identidad, navegación y controles principales */
+body[data-nf-mobile-palette="true"] .logo > i,
+body[data-nf-mobile-palette="true"] .logo span,
+body[data-nf-mobile-palette="true"] .marca-icono,
+body[data-nf-mobile-palette="true"] .marca-fit,
+body[data-nf-mobile-palette="true"] .kicker {
+  color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .header-navbar,
+body[data-nf-mobile-palette="true"] .rc-top {
+  border-color: var(--nf-accent-border) !important;
+  background: var(--nf-accent-soft) !important;
+  box-shadow: 0 4px 16px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] .navbar,
+body[data-nf-mobile-palette="true"] .nav-menu {
+  border-color: var(--nf-accent-border) !important;
+}
+body[data-nf-mobile-palette="true"] .menu-toggle,
+body[data-nf-mobile-palette="true"] #mobile-menu {
+  border-color: var(--nf-accent-border) !important;
+  background: var(--nf-accent-soft) !important;
+  color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .nav-link[aria-current="page"],
+body[data-nf-mobile-palette="true"] .nav-link:hover,
+body[data-nf-mobile-palette="true"] .rc-top .atras {
+  border-color: var(--nf-accent-border) !important;
+  background: var(--nf-accent-soft) !important;
+  color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .btn-main,
+body[data-nf-mobile-palette="true"] .serv-btn-primary,
+body[data-nf-mobile-palette="true"] .serv-login-link,
+body[data-nf-mobile-palette="true"] .ej-btn,
+body[data-nf-mobile-palette="true"] .ej-tab.on,
+body[data-nf-mobile-palette="true"] .indice button.on {
+  border-color: var(--nf-accent) !important;
+  background: var(--nf-accent) !important;
+  color: var(--nf-mobile-accent-contrast, #ffffff) !important;
+  box-shadow: 0 6px 16px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] .btn-secondary,
+body[data-nf-mobile-palette="true"] .serv-btn-outline {
+  border-color: var(--nf-accent-border) !important;
+  background: var(--nf-accent-soft) !important;
+  color: var(--nf-accent-dark) !important;
+}
+
+/* Acentos de marca en Servicios, Ejercicios y Recetas */
+body[data-nf-mobile-palette="true"] .serv-kicker,
+body[data-nf-mobile-palette="true"] .serv-eyebrow,
+body[data-nf-mobile-palette="true"] .serv-hero h1 span,
+body[data-nf-mobile-palette="true"] .serv-hero-note i,
+body[data-nf-mobile-palette="true"] .serv-specialty-icon,
+body[data-nf-mobile-palette="true"] .serv-tool-icon,
+body[data-nf-mobile-palette="true"] .serv-specialty-details summary,
+body[data-nf-mobile-palette="true"] .serv-habit-details summary,
+body[data-nf-mobile-palette="true"] .serv-habit-link,
+body[data-nf-mobile-palette="true"] .serv-plan-price strong,
+body[data-nf-mobile-palette="true"] .serv-step > div,
+body[data-nf-mobile-palette="true"] .serv-specialty-more > a,
+body[data-nf-mobile-palette="true"] .serv-habit-details a,
+body[data-nf-mobile-palette="true"] .serv-source-list a,
+body[data-nf-mobile-palette="true"] .ej-kicker,
+body[data-nf-mobile-palette="true"] .ej-mini-icon,
+body[data-nf-mobile-palette="true"] .ej-hint i,
+body[data-nf-mobile-palette="true"] .ej-op-check,
+body[data-nf-mobile-palette="true"] .ej-week-progress strong,
+body[data-nf-mobile-palette="true"] .rc-hero h1 span,
+body[data-nf-mobile-palette="true"] .ver-receta {
+  color: var(--nf-accent-dark) !important;
+}
+
+/* Superficies suaves y bordes de tarjetas; estados y avisos conservan sus colores. */
+body[data-nf-mobile-palette="true"] .serv-specialty-icon,
+body[data-nf-mobile-palette="true"] .serv-tool-icon,
+body[data-nf-mobile-palette="true"] .serv-eyebrow,
+body[data-nf-mobile-palette="true"] .serv-habit-action,
+body[data-nf-mobile-palette="true"] .ej-op.on,
+body[data-nf-mobile-palette="true"] .ej-acc[open] summary,
+body[data-nf-mobile-palette="true"] .ej-hint,
+body[data-nf-mobile-palette="true"] .ej-seleccion-resumen,
+body[data-nf-mobile-palette="true"] .ej-timer,
+body[data-nf-mobile-palette="true"] .ej-visual-placeholder,
+body[data-nf-mobile-palette="true"] .ej-mini-icon,
+body[data-nf-mobile-palette="true"] .ej-tag,
+body[data-nf-mobile-palette="true"] .ej-dato,
+body[data-nf-mobile-palette="true"] .ej-dia-count,
+body[data-nf-mobile-palette="true"] .hero-chips span,
+body[data-nf-mobile-palette="true"] .indice button:hover {
+  border-color: var(--nf-accent-border) !important;
+  background-color: var(--nf-accent-soft) !important;
+  color: var(--nf-accent-dark) !important;
+}
+body[data-nf-mobile-palette="true"] .serv-final-cta {
+  background: linear-gradient(130deg, var(--nf-accent-darker), var(--nf-accent) 68%, color-mix(in srgb, var(--nf-accent) 72%, #ffffff)) !important;
+}
+body[data-nf-mobile-palette="true"] .serv-specialty-card,
+body[data-nf-mobile-palette="true"] .serv-tool-card,
+body[data-nf-mobile-palette="true"] .serv-plan-card,
+body[data-nf-mobile-palette="true"] .serv-step,
+body[data-nf-mobile-palette="true"] .ej-card,
+body[data-nf-mobile-palette="true"] .ej-acc,
+body[data-nf-mobile-palette="true"] .ej-serie,
+body[data-nf-mobile-palette="true"] .ej-mini-info,
+body[data-nf-mobile-palette="true"] .item,
+body[data-nf-mobile-palette="true"] .indice button,
+body[data-nf-mobile-palette="true"] .ingredientes-panel {
+  border-color: color-mix(in srgb, var(--nf-accent) 24%, #dfeae1) !important;
+  box-shadow: 0 6px 18px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] .serv-specialty-more .serv-evidence-note,
+body[data-nf-mobile-palette="true"] .serv-habit-action {
+  border-left-color: var(--nf-accent) !important;
+  background: var(--nf-accent-soft) !important;
+}
+body[data-nf-mobile-palette="true"].servicios-page {
+  --sv-green: var(--nf-accent);
+  --sv-green-dark: var(--nf-accent-dark);
+  --sv-green-light: var(--nf-accent-soft);
+  --sv-border: color-mix(in srgb, var(--nf-accent) 25%, #dfeae1);
+  --sv-shadow: 0 14px 35px var(--nf-accent-shadow);
+}
+body[data-nf-mobile-palette="true"].rc {
+  --terracota: var(--nf-accent);
+  --oliva: var(--nf-accent-dark);
+  --verde-claro: var(--nf-accent-soft);
+  --verde-medio: var(--nf-accent-soft-strong);
+  --linea: color-mix(in srgb, var(--nf-accent) 24%, #dce9df);
+  --sombra: 0 10px 28px var(--nf-accent-shadow);
+}
+body[data-nf-mobile-palette="true"] {
+  --ej-verde: var(--nf-accent);
+  --ej-verde-oscuro: var(--nf-accent-dark);
+  --ej-verde-claro: var(--nf-accent-soft);
+  --ej-verde-suave: color-mix(in srgb, var(--nf-accent) 7%, #ffffff);
+  --ej-borde: color-mix(in srgb, var(--nf-accent) 25%, #dfeae1);
+  --ej-sombra: 0 14px 35px var(--nf-accent-shadow);
+}
+body[data-nf-mobile-palette="true"] .ej-hero {
+  background: linear-gradient(135deg, var(--nf-accent-darker), var(--nf-accent-dark)) !important;
+  box-shadow: 0 18px 38px var(--nf-accent-shadow) !important;
+}
+body[data-nf-mobile-palette="true"] .ej-week-progress > span > i,
+body[data-nf-mobile-palette="true"] .ej-card-progress > i {
+  background: linear-gradient(90deg, var(--nf-accent), var(--nf-accent-dark)) !important;
+}
+body[data-nf-mobile-palette="true"] .ej-tab.done,
+body[data-nf-mobile-palette="true"] .ej-serie.done .ej-serie-check {
+  background: var(--nf-accent) !important;
+  border-color: var(--nf-accent-border) !important;
+  color: var(--nf-mobile-accent-contrast, #ffffff) !important;
+}
+body[data-nf-mobile-palette="true"] .ingredientes-barra > span {
+  background: linear-gradient(90deg, var(--nf-accent), var(--nf-accent-dark)) !important;
+}
+body[data-nf-mobile-palette="true"] .ingrediente-etiqueta input { accent-color: var(--nf-accent) !important; }
+
+/* Modo oscuro: superficies homogéneas y texto legible sin tocar colores semánticos. */
+body[data-nf-mobile-theme="dark"] {
+  background: #101814 !important;
+  color: #edf4ef !important;
+}
+body[data-nf-mobile-theme="dark"] .header-navbar,
+body[data-nf-mobile-theme="dark"] .navbar,
+body[data-nf-mobile-theme="dark"] .nav-menu,
+body[data-nf-mobile-theme="dark"] main > section,
+body[data-nf-mobile-theme="dark"] .serv-section,
+body[data-nf-mobile-theme="dark"] .serv-tools-section,
+body[data-nf-mobile-theme="dark"] .serv-how-section,
+body[data-nf-mobile-theme="dark"] .rc-top,
+body[data-nf-mobile-theme="dark"] .rc-hero,
+body[data-nf-mobile-theme="dark"] .serv-footer,
+body[data-nf-mobile-theme="dark"] .rc-footer {
+  background-color: #17221b !important;
+  color: #edf4ef !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-specialty-card,
+body[data-nf-mobile-theme="dark"] .serv-tool-card,
+body[data-nf-mobile-theme="dark"] .serv-plan-card,
+body[data-nf-mobile-theme="dark"] .serv-step,
+body[data-nf-mobile-theme="dark"] .ej-card,
+body[data-nf-mobile-theme="dark"] .ej-acc,
+body[data-nf-mobile-theme="dark"] .ej-mini-info,
+body[data-nf-mobile-theme="dark"] .ej-serie,
+body[data-nf-mobile-theme="dark"] .item,
+body[data-nf-mobile-theme="dark"] .indice button,
+body[data-nf-mobile-theme="dark"] .ingredientes-panel,
+body[data-nf-mobile-theme="dark"] .ingredientes-checklist li {
+  background: #202d25 !important;
+  border-color: #34483a !important;
+  color: #edf4ef !important;
+}
+body[data-nf-mobile-theme="dark"] h1,
+body[data-nf-mobile-theme="dark"] h2,
+body[data-nf-mobile-theme="dark"] h3,
+body[data-nf-mobile-theme="dark"] h4,
+body[data-nf-mobile-theme="dark"] .serv-specialty-card p,
+body[data-nf-mobile-theme="dark"] .serv-tool-card p,
+body[data-nf-mobile-theme="dark"] .serv-habit-details p,
+body[data-nf-mobile-theme="dark"] .serv-specialty-more li,
+body[data-nf-mobile-theme="dark"] .serv-section-heading p,
+body[data-nf-mobile-theme="dark"] .serv-hero-copy > p,
+body[data-nf-mobile-theme="dark"] .serv-plan-desc,
+body[data-nf-mobile-theme="dark"] .serv-step p,
+body[data-nf-mobile-theme="dark"] .ej-wrap,
+body[data-nf-mobile-theme="dark"] .ej-sub,
+body[data-nf-mobile-theme="dark"] .rc-hero > p,
+body[data-nf-mobile-theme="dark"] .serv-prices-note {
+  color: #d5e0d8 !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-habit-details,
+body[data-nf-mobile-theme="dark"] .serv-specialty-details {
+  border-top-color: #3b5142 !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-habit-action,
+body[data-nf-mobile-theme="dark"] .serv-specialty-more .serv-evidence-note {
+  background: #253a2c !important;
+  color: #dbe9df !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-habit-details summary,
+body[data-nf-mobile-theme="dark"] .serv-specialty-details summary {
+  color: #a6dfb5 !important;
+}
+body[data-nf-mobile-theme="dark"] .ingrediente-etiqueta,
+body[data-nf-mobile-theme="dark"] .ingredientes-cabecera p,
+body[data-nf-mobile-theme="dark"] .ingredientes-mensaje {
+  color: #e5eee8 !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-footer,
+body[data-nf-mobile-theme="dark"] .rc-footer {
+  background: #0f1712 !important;
+}
+body[data-nf-mobile-theme="dark"] .serv-final-cta { color: #fff !important; }
