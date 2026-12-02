@@ -34,7 +34,7 @@
 .serv-habit-action {
     margin-top: 15px;
     padding: 11px 12px;
-    border-left: 3px solid var(--sv-green, var(--sv-green, #23864a));
+    border-left: 3px solid var(--sv-green, #23864a);
     border-radius: 0 10px 10px 0;
     background: #f1f8f2;
     color: #43564a;
@@ -83,41 +83,6 @@
     text-decoration: underline;
 }
 
-.serv-habits-disclaimer {
-    max-width: 1120px;
-    margin: 24px auto 0;
-    padding: 13px 15px;
-    border: 1px solid #e4e9e5;
-    border-radius: 13px;
-    background: #fff;
-    color: #68756c;
-    font-size: .72rem;
-    line-height: 1.65;
-}
-
-.serv-habits-disclaimer i {
-    margin-right: 6px;
-    color: var(--sv-green, #23864a);
-}
-
-.serv-habits-sources {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 16px;
-    max-width: 1120px;
-    margin: 13px auto 0;
-    color: #68756c;
-    font-size: .7rem;
-}
-
-.serv-habits-sources a {
-    color: var(--sv-green, #23864a);
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
-
 @media (max-width: 680px) {
     .serv-habits-section .serv-tools-grid {
         grid-template-columns: 1fr;
@@ -140,3 +105,24 @@
 .serv-source-list { display:grid; gap:8px; margin:12px 0 0; padding-left:18px; color:var(--sv-muted, #68756c); font-size:.73rem; }
 .serv-habits-info-card { grid-column:1 / -1; max-width:100%; }
 @media (max-width:680px) { .serv-habits-info-card { grid-column:auto; } }
+
+
+/* Tarjetas educativas con información secundaria contraída en su interior. */
+.serv-habit-card h3 { line-height:1.4; }
+.serv-habit-card .serv-habit-details summary {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    list-style:none;
+}
+.serv-habit-card .serv-habit-details summary::-webkit-details-marker { display:none; }
+.serv-habit-card .serv-habit-details summary::after {
+    content:"+";
+    flex:0 0 auto;
+    color:var(--sv-green, #23864a);
+    font-size:1rem;
+    font-weight:800;
+}
+.serv-habit-card .serv-habit-details[open] summary::after { content:"−"; }
+.serv-habit-card .serv-habit-details p { margin:9px 0 0; }
