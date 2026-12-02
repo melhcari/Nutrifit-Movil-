@@ -3,8 +3,6 @@
 (function () {
   "use strict";
   const KEY = "nutrifit-mobile-appearance-global";
-  const MOBILE = window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
-  if (!MOBILE) return;
 
   function validColor(value) {
     return typeof value === "string" && /^#[0-9a-fA-F]{6}$/.test(value);
@@ -72,4 +70,6 @@
   window.addEventListener("storage", (event) => {
     if (event.key === KEY) apply(readAppearance());
   });
+
+  window.addEventListener("pageshow", () => apply(readAppearance()));
 })();
