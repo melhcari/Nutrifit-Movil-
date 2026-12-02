@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="responsivo.css">
     <link rel="stylesheet" href="mejoras.css">
     <link rel="stylesheet" href="servicios.css?v=20261102-servicios1">
@@ -19,6 +19,7 @@
 
     <!-- Tema global personalizado de NutriFit Móvil -->
     <link rel="stylesheet" href="perfil-movil.css?v=20261118-global1">
+    <link rel="stylesheet" href="tema-movil.css?v=20261202-global2">
 </head>
 <body class="servicios-page">
     <header class="header-navbar">
@@ -69,29 +70,68 @@
             <div class="serv-section-heading">
                 <span class="serv-kicker">EN QUÉ PODEMOS ACOMPAÑARTE</span>
                 <h2 id="especialidades-title">Servicios pensados para tus objetivos</h2>
-                <p>Conoce las áreas de NutriFit y elige por dónde quieres comenzar.</p>
+                <p>Abre cada tarjeta para consultar consejos prácticos y su respaldo informativo.</p>
             </div>
             <div class="serv-specialty-grid">
                 <article class="serv-specialty-card">
                     <div class="serv-specialty-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
-                    <span class="serv-card-label">ALIMENTACIÓN</span>
+                    <span class="serv-card-label">ALIMENTACIÓN Y BIENESTAR</span>
                     <h3>Control de peso</h3>
-                    <p>Estrategias sostenibles para perder grasa o ganar masa, ajustadas a tu ritmo y a tus objetivos.</p>
-                    <a href="#herramientas">Conoce las herramientas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    <p>Construye hábitos sostenibles de alimentación, movimiento, descanso y autocuidado; evita las dietas extremas.</p>
+                    <details class="serv-specialty-details">
+                        <summary>Ver consejos prácticos <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                        <div class="serv-specialty-more">
+                            <h4>¿Por dónde comenzar?</h4>
+                            <ul>
+                                <li>Incluye variedad: verduras, frutas, legumbres, cereales integrales y fuentes de proteína.</li>
+                                <li>Planea comidas que se adapten a tus horarios, presupuesto y preferencias.</li>
+                                <li>Combina alimentación, actividad física, sueño y manejo del estrés.</li>
+                                <li>Observa la constancia de tus hábitos: el peso puede fluctuar y no depende de un solo factor.</li>
+                            </ul>
+                            <p class="serv-evidence-note">El peso también puede verse influido por medicamentos, condiciones de salud, genética, edad y entorno. No existe una estrategia idéntica para todas las personas.</p>
+                            <a href="https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html" target="_blank" rel="noopener noreferrer">Fuente: CDC · Pasos para controlar el peso <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </details>
                 </article>
                 <article class="serv-specialty-card serv-specialty-featured">
                     <div class="serv-specialty-icon"><i class="fa-solid fa-person-running" aria-hidden="true"></i></div>
-                    <span class="serv-card-label">RENDIMIENTO</span>
+                    <span class="serv-card-label">ENERGÍA Y RENDIMIENTO</span>
                     <h3>Nutrición deportiva</h3>
-                    <p>Organiza tu alimentación e hidratación para acompañar tus entrenamientos y tu recuperación.</p>
-                    <a href="#herramientas">Conoce las herramientas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    <p>Organiza tu alimentación e hidratación para acompañar el entrenamiento, el rendimiento y la recuperación.</p>
+                    <details class="serv-specialty-details">
+                        <summary>Ver consejos prácticos <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                        <div class="serv-specialty-more">
+                            <h4>Lo que conviene saber</h4>
+                            <ul>
+                                <li>Los carbohidratos aportan energía para el ejercicio; elige avena, frutas, arroz, tortilla o pan.</li>
+                                <li>La proteína contribuye a reparar y mantener los tejidos; puede venir de huevo, lácteos, legumbres, pescado, pollo o tofu.</li>
+                                <li>Hidrátate según el calor, la duración y la intensidad de la actividad.</li>
+                                <li>Después de entrenar, una comida habitual con carbohidratos y proteína puede apoyar la recuperación.</li>
+                            </ul>
+                            <p class="serv-evidence-note">En sesiones de menos de una hora, el agua suele ser suficiente para muchas personas. En entrenamientos prolongados o intensos, las necesidades pueden cambiar.</p>
+                            <a href="https://www.medlineplus.gov/spanish/ency/article/002458.htm" target="_blank" rel="noopener noreferrer">Fuente: MedlinePlus · Nutrición y desempeño atlético <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </details>
                 </article>
                 <article class="serv-specialty-card">
                     <div class="serv-specialty-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div>
-                    <span class="serv-card-label">APRENDIZAJE</span>
+                    <span class="serv-card-label">APRENDIZAJE Y DECISIONES</span>
                     <h3>Educación alimentaria</h3>
-                    <p>Aprende a leer etiquetas, reconocer porciones y tomar decisiones informadas en tu día a día.</p>
-                    <a href="index.html#aprende">Explorar Aprende <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    <p>Aprende a interpretar etiquetas, comparar productos y armar comidas variadas sin clasificar alimentos como prohibidos.</p>
+                    <details class="serv-specialty-details">
+                        <summary>Ver consejos prácticos <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                        <div class="serv-specialty-more">
+                            <h4>Aprende a leer una etiqueta</h4>
+                            <ul>
+                                <li>Revisa primero el tamaño de la porción y cuántas porciones contiene el envase.</li>
+                                <li>Compara productos similares usando la misma cantidad como referencia.</li>
+                                <li>Observa energía, azúcares, grasas saturadas, sodio, fibra y proteína según tus necesidades.</li>
+                                <li>En México, identifica los sellos frontales de advertencia y úsalos como una señal para comparar opciones.</li>
+                            </ul>
+                            <p class="serv-evidence-note">La etiqueta describe el producto y su porción declarada; no determina por sí sola si un alimento es adecuado para cada persona.</p>
+                            <a href="https://www.gob.mx/promosalud/acciones-y-programas/etiquetado-de-alimentos" target="_blank" rel="noopener noreferrer">Fuente: Gobierno de México · Etiquetado <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </details>
                 </article>
             </div>
         </section>
@@ -180,14 +220,25 @@
                 </article>
             </div>
         
-            <p class="serv-habits-disclaimer"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Estas son recomendaciones generales de educación y bienestar. Ajusta la actividad y la alimentación a tu edad, condición física y estado de salud. Si tienes una enfermedad, lesión, embarazo o indicación médica, consulta a un profesional antes de hacer cambios importantes.</p>
-            <div class="serv-habits-sources" aria-label="Fuentes de información">
-                <span>Fuentes para profundizar:</span>
-                <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">OMS · Alimentación saludable</a>
-                <a href="https://www.who.int/initiatives/behealthy/physical-activity" target="_blank" rel="noopener noreferrer">OMS · Actividad física</a>
-                <a href="https://www.cdc.gov/sleep/about/" target="_blank" rel="noopener noreferrer">CDC · Sueño</a>
-                <a href="https://ods.od.nih.gov/HealthInformation/ODS_Frequently_Asked_Questions.aspx" target="_blank" rel="noopener noreferrer">NIH · Suplementos</a>
+                <article class="serv-tool-card serv-habit-card serv-habits-info-card">
+                    <div class="serv-tool-icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div>
+                    <div class="serv-tool-top"><span class="serv-tool-category">USO RESPONSABLE</span><span class="serv-access access-all">INFORMACIÓN GENERAL</span></div>
+                    <h3>Consejos educativos, no recetas universales</h3>
+                    <p>Adapta las recomendaciones a tu edad, experiencia, salud y necesidades personales.</p>
+                    <details class="serv-habit-details">
+                        <summary>Ver precauciones y fuentes</summary>
+                        <p>Si tienes una lesión, enfermedad, embarazo, tomas medicamentos o necesitas una pauta individual, consulta a un profesional de salud o nutrición antes de hacer cambios importantes.</p>
+                        <ul class="serv-source-list">
+                            <li><a href="https://www.who.int/es/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">OMS · Alimentación saludable</a></li>
+                            <li><a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity" target="_blank" rel="noopener noreferrer">OMS · Actividad física</a></li>
+                            <li><a href="https://acsm.org/resistance-training-guidelines-update-2026/" target="_blank" rel="noopener noreferrer">ACSM · Fuerza, guía 2026</a></li>
+                            <li><a href="https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html" target="_blank" rel="noopener noreferrer">CDC · Control de peso</a></li>
+                            <li><a href="https://ods.od.nih.gov/HealthInformation/ODS_Frequently_Asked_Questions.aspx" target="_blank" rel="noopener noreferrer">NIH · Suplementos</a></li>
+                        </ul>
+                    </details>
+                </article>
             </div>
+
         </section>
 
         <!-- PLANES -->
@@ -310,6 +361,6 @@
     </script>
 
     <!-- Sincroniza el color y tema guardados en Mi perfil -->
-    <script src="tema-movil.js?v=20261118-global1" defer></script>
+    <script src="tema-movil.js?v=20261202-global2" defer></script>
 </body>
 </html>
